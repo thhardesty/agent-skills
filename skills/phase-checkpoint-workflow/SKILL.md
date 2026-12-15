@@ -19,13 +19,13 @@ what the artifacts must look like for a GSD migration to read them.
 - Answering "which phase will X happen?" — auditing scheduling claims across the docs.
 - Answering "what should we build next?" between phases — summarizing status and recommending one.
 - Not for the Godot-specific mechanics of a freeze (version ritual, tags, push) — that is
-  `godot-game-development` → "Freezing a phase and opening the next".
+  the Godot skills in this collection → "Freezing a phase and opening the next".
 
 ## The loop
 
 1. **Plan with an outline**, not a spec: what the thing is, then the build order.
 2. **Work one phase at a time** — but never confuse a phase with a session (see below).
-3. **Write a checkpoint at every phase boundary** — the record a stranger, or he from Telegram, can resume from.
+3. **Write a checkpoint at every phase boundary** — the record a stranger, or he from a phone or another machine, can resume from.
 4. **Start sessions freely** and re-onboard from the docs on disk, never from chat history. Keep a
    context only while it is still earning its place.
 5. **Freeze before advancing**: the finished phase becomes done and non-goals get named.
@@ -151,7 +151,7 @@ Rules that prevent the drift repeating:
 The phase/session mapping is deliberately many-to-many and is a judgement call each time:
 
 - **A phase may span sessions** (a big phase, or work split across a home session and later a
-  remote/Telegram one at work).
+  short remote one on a phone).
 - **A session may span phases** (two small phases in one sitting, continuing past a boundary).
 - **A session may be compressed and continued** when the remaining work genuinely needs the
   precedent of what was just built or debugged.
@@ -159,11 +159,11 @@ The phase/session mapping is deliberately many-to-many and is a judgement call e
 What drives the call:
 
 1. **Phase size** — how much code and verification the phase carries.
-2. **Where he is working** — full desktop/IDE sessions can hold a long phase; Telegram-from-work sessions
+2. **Where he is working** — full desktop/IDE sessions can hold a long phase; short phone-based sessions
    are short, and read the repo on a phone, so the disk record has to carry everything.
 3. **Context pressure** — whether the next step is derivable from disk or only from the live thread.
 4. **What kind of work it is** — read-only onboarding, verification and evidence (a screenshot or
-   a clip) fit a Telegram-from-work session; visual and geometry judgement (sprite canvas
+   a clip) fit a short phone-based session; visual and geometry judgement (sprite canvas
    alignment, animation tweaks, "does this feel right") waits for a desktop/IDE session where he can
    actually see it. Produce the evidence now; leave the tuning for later.
 
@@ -186,14 +186,14 @@ What drives the call:
   `ROADMAP.md` statuses plus `docs/checkpoints/`. Do not write a checkpoint per session.
 - **Stopping mid-phase** is normal. Append a short `## Resume point` block to that phase's checkpoint
   file (create it early rather than at the end) so a compaction or a new session does not lose it.
-  Keep it to one screen — a Telegram session reads it on a phone.
+  Keep it to one screen — a phone session reads it on a small screen.
 - **Several phases in one session** still means a checkpoint per boundary. The boundary is where
   statuses flip and every number gets re-derived; batching three checkpoints at the end of a long
   session is how a record gets written from memory instead of from disk.
 
 ## Freezing a phase
 
-All four rules live in `godot-game-development` → "Freezing a phase and opening the next"
+All four rules live in the Godot skills in this collection → "Freezing a phase and opening the next"
 (flip statuses, name non-goals, re-derive every number, `pre-phase-<N>` tag, version bump, push the
 tag). The generic part is: **do not let a finished phase keep a partial marker** — it reads as work
 outstanding and the next session reopens an answered question.
