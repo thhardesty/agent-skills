@@ -8,7 +8,7 @@ description: "Fixed timestep, CCD, damping, solver iterations, layers."
 Most "bad physics" is a mismatch between the fixed-rate simulation and the variable-rate render
 loop, or untuned CCD, mass, damping and layer settings. This skill owns those engine-neutral
 decisions and the checks that prove them. The engine's bodies, callbacks and settings come from
-`godot-physics`, the Unity physics docs or Roblox physics docs; load both when tuning inside an engine.
+`godot-physics` or the Unity physics docs; load both when tuning inside an engine.
 
 ## When to use
 
@@ -17,7 +17,7 @@ decisions and the checks that prove them. The engine's bodies, callbacks and set
 - Deciding what runs in the fixed step and what in the render frame, and how to interpolate.
 - Tuning gravity, mass, damping, restitution, solver iterations, sleeping and the layer matrix.
 
-**Not this skill:** engine API (`godot-physics`, the Unity physics docs, Roblox physics docs), character
+**Not this skill:** engine API (`godot-physics`, the Unity physics docs), character
 controller code (`godot-2d-movement`), jump arcs and forgiveness windows (`platformer`), camera
 smoothing (`camera-systems`), CPU cost of the simulation (`performance-optimization`).
 

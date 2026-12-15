@@ -17,7 +17,7 @@ controller body, raycasts and networking.
 
 **When not to use:** camera follow, orbit and look smoothing (`camera-systems`); juice
 (`game-feel`); the raycast API (`godot-physics`, the Unity physics docs, the Unreal Gameplay API docs);
-replication and prediction (engine multiplayer skill, Roblox networking docs on Roblox).
+replication and prediction (`godot-multiplayer`, or the engine's networking docs).
 
 ## Workflow
 

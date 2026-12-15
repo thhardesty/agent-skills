@@ -15,7 +15,7 @@ Version notes). Treat all client input as untrusted; keep the server authoritati
   auto-spawning/syncing nodes across peers.
 
 **When *not* to use:** local split-screen (no networking); raw TCP/UDP/WebSocket protocol
-work (`PacketPeer`); HTTP requests; Roblox → Roblox networking docs; persistence →
+work (`PacketPeer`); HTTP requests; persistence →
 `save-systems`.
 
 ## Core workflow

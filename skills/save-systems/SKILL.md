@@ -16,7 +16,7 @@ versioning, slots and location. Genre skills decide what goes in it.
 - Save slots, quicksave, autosave, crash-safe writes, backups.
 - Old saves failing after a code or content change.
 
-**Not this skill:** Roblox cloud persistence (Roblox DataStore docs), the data model itself
+**Not this skill:** the data model itself
 (`godot-resources`, the Unity ScriptableObject docs), rebinding data shape (`input-systems`), save
 screens and rollback in a visual novel (`visual-novel`).
 

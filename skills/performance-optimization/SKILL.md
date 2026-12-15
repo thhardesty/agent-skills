@@ -17,7 +17,7 @@ fixes that recur; each engine's profiler is listed below and in the reference.
 - Choosing what to optimize, setting budgets, or adding a performance check to CI.
 
 **Not this skill:** physics stability (`physics-tuning`), install or download size
-(the Unity build-size docs), network latency (Roblox networking docs, `godot-multiplayer`), shader maths
+(the Unity build-size docs), network latency (`godot-multiplayer`), shader maths
 (`shader-programming`).
 
 ## Core workflow
@@ -65,15 +65,8 @@ Unity 6.3 LTS : Profiler window + Frame Debugger. ProfilerRecorder on "CPU Main 
                 and "GPU Frame Time" (release players need Frame Timing Stats in Player Settings).
 Unreal 5.8    : stat unit (Frame / Game / Draw / RHIT / GPU), stat scenerendering (draw calls),
                 Unreal Insights; `csvprofile frames=600` writes a CSV capture you can read.
-Roblox        : MicroProfiler (Ctrl+F6 in Studio and the desktop client; mobile via its web UI).
 # Game and Draw are CPU threads; GPU is the graphics card. Whichever is nearest Frame wins.
 ```
-
-**Roblox:** profile on a mid-range phone, because a capped desktop hides the problem. With
-Studio Assistant, Roblox Studio's MicroProfiler (reads MicroProfiler captures) and
-Roblox Studio's scene-analysis tools (rendering cost, memory, leaked instances) give real data; use
-Roblox Studio's built-in tools to run checks in Studio, Roblox physics docs for assembly and simulation
-cost, and Roblox networking docs when "lag" means network delay rather than frame time.
 
 ### 3. Headless CPU frame-time check (Godot)
 
@@ -202,9 +195,5 @@ Last verified: 2026-11-11.
   (https://docs.unity.com/en-us/engine/6000.3/manual/materials-and-shaders/shaders/shader-troubleshooting/shader-reduce-stalling/shader-prevent-stutter/shader-pso-trace-warming/shader-pso-introduction).
 - Unreal: PSO precaching (https://dev.epicgames.com/documentation/unreal-engine/pso-precaching-for-unreal-engine);
   `csvprofile` (https://docs.unrealengine.com/4.27/en-US/TestingAndOptimization/PerformanceAndProfiling/CSVProfiler).
-- Roblox: MicroProfiler shortcuts and mobile web UI
-  (https://create.roblox.com/docs/performance-optimization/microprofiler.md); built-in
-  Assistant skills Roblox Studio's MicroProfiler and Roblox Studio's scene-analysis tools
-  (https://create.roblox.com/docs/assistant/skills.md).
 - RenderDoc 1.47 (2026-10-31), Tracy 0.15.0 (2026-11-05), Unity Project Auditor package 3.2.0
   (2026-11-03): GitHub releases and the Unity package registry.

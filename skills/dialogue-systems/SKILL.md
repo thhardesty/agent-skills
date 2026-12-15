@@ -17,7 +17,7 @@ choices and flags are enough. Never build a new scripting language.
 - Wiring a dialogue runtime into the game loop: advance, show choices, run commands, persist.
 
 **Not this skill:** VN presentation and flow (`visual-novel`), quest logic (`rpg`), widget
-code (`godot-ui-control`, Roblox UI docs) and UI layout rules (`game-ui-ux`), persisting variables
+code (`godot-ui-control`) and UI layout rules (`game-ui-ux`), persisting variables
 across sessions (`save-systems`).
 
 ## Core workflow

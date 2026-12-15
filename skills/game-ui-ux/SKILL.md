@@ -16,8 +16,8 @@ state; the engine UI skill supplies nodes, components and styling.
   polls game state every frame.
 - Structuring screen flow (title, game, pause, settings, confirm) as a stack.
 
-**Not this skill:** widget APIs and themes (`godot-ui-control`, Roblox UI docs, Unity UGUI or UI
-Toolkit through the Unity skills), visual juice (`game-feel`), conversation flow and choice
+**Not this skill:** widget APIs and themes (`godot-ui-control`, or the engine's own UI docs), visual
+  juice (`game-feel`), conversation flow and choice
 logic (`dialogue-systems`), rebinding screens' input logic (`input-systems`), UI art and icons
 (`create-game-assets`).
 

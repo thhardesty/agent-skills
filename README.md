@@ -23,6 +23,8 @@ agent that supports the Agent Skills format (`SKILL.md` in a named folder).
 - Removed `Related skills` sections and cross-references to skills that are not in this repo
   (Unity/Unreal/Roblox/three.js/Phaser/PixiJS companion skills). References to those now point
   to the engine's documentation instead; Context7 can fetch it.
+- Removed all Roblox references (not a target engine); the engine-neutral skills now cite
+  Godot, Unity and Unreal only.
 - Removed Hermes-specific metadata and tool references; `create-game-assets` now hands off to
   whatever image-generation tool the environment provides, or stops at the brief if none exists.
 - Everything else is unchanged: all engine-specific code samples, gotchas, scripts and
