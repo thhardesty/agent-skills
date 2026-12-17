@@ -1,6 +1,9 @@
-# agent-skills
+# agentic-gamedev-skills
 
-Agent-agnostic Agent Skills for AI agents in JetBrains Air (Copilot and ACP agents),
+A curated set of Agent Skills (SKILL.md) for AI agents doing game development —
+Godot 4.7 and engine-neutral disciplines, genres, and publishing workflows.
+
+Agent-agnostic: written for AI agents in JetBrains Air (Copilot and ACP agents),
 adapted from the Hermes Agent skill set. Also readable by Hermes itself and any other
 agent that supports the Agent Skills format (`SKILL.md` in a named folder).
 
